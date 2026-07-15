@@ -1,0 +1,20 @@
+========================================
+  车牌识别系统 - 安装说明 (项目6) YOLO版
+========================================
+
+第1步：装 Python
+  打开 https://www.python.org/downloads/
+  下载 Python 3.12，安装时勾选 "Add Python to PATH"
+  装完后重启电脑
+
+第2步：装依赖
+  打开 cmd（按 Win+R，输入 cmd，回车）
+  输入下面命令，回车：
+
+  cd /d "C:\Users\123\Desktop\6-YOLO车牌识别系统"
+  pip install -r requirements.txt
+
+第3步：运行
+  还是上面那个 cmd，输入：
+
+  python predict.py test_images\real_car.jpg
